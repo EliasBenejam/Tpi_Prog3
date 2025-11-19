@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Sistema de Gestión de Cursos</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- Bootstrap 4 CDN -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="home">
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <a class="navbar-brand" href="index.html">Academia Cursos</a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarMain">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarMain">
+      <ul id="menuLinks" class="navbar-nav ml-auto">
+        <!-- menú dinámico -->
+      </ul>
+    </div>
+  </nav>
+
+  <header class="jumbotron jumbotron-fluid text-center mb-0 hero-home">
+    <div class="container">
+      <h1 class="display-4">Sistema de Gestión de Cursos</h1>
+      <p class="lead">
+        Inscribite online a los cursos de la academia y administrá las inscripciones desde un panel web.
+      </p>
+      <div class="mt-4">
+        <a href="login.html" class="btn btn-light btn-lg mr-2">Iniciar sesión</a>
+        <a href="register.html" class="btn btn-outline-light btn-lg">Registrarse</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container my-5">
+    <section class="row text-center">
+      <article class="col-md-4 mb-4">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title">Cursos disponibles</h5>
+            <p class="card-text">
+              Consultá el catálogo de cursos activos, su duración y cantidad de cupos.
+            </p>
+          </div>
+        </div>
+      </article>
+      <article class="col-md-4 mb-4">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title">Inscripciones online</h5>
+            <p class="card-text">
+              Realizá tu inscripción a un curso desde la web. El administrador podrá aprobarla o rechazarla.
+            </p>
+          </div>
+        </div>
+      </article>
+      <article class="col-md-4 mb-4">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title">Panel de administración</h5>
+            <p class="card-text">
+              Desde el rol ADMIN se gestionan los cursos, usuarios e inscripciones.
+            </p>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer-main text-center py-3">
+    <small>Programación III - TPI 2025 - Sistema de Gestión de Cursos</small>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

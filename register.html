@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Registro - Sistema de Gestión de Cursos</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="register">
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <a class="navbar-brand" href="index.html">Academia Cursos</a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarMain">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarMain">
+      <ul id="menuLinks" class="navbar-nav ml-auto"></ul>
+    </div>
+  </nav>
+
+  <main class="container my-5">
+    <h2 class="text-center mb-4">Registro de usuario</h2>
+    <div class="row justify-content-center">
+      <div class="col-md-6">
+        <form id="formRegister" class="card shadow-sm p-4">
+          <div class="form-group">
+            <label for="regNombre">Nombre</label>
+            <input type="text" id="regNombre" class="form-control" required />
+          </div>
+          <div class="form-group">
+            <label for="regEmail">Email</label>
+            <input type="email" id="regEmail" class="form-control" required />
+          </div>
+          <div class="form-group">
+            <label for="regPassword">Contraseña</label>
+            <input type="password" id="regPassword" class="form-control" required minlength="4" />
+          </div>
+          <button type="submit" class="btn btn-success btn-block">Registrarme</button>
+          <p class="mt-3 mb-0 text-center">
+            ¿Ya tenés cuenta?
+            <a href="login.html">Ingresá aquí</a>
+          </p>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer-main text-center py-3">
+    <small>Registro - Sistema de Gestión de Cursos</small>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

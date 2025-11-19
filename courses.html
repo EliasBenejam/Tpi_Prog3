@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Cursos - Sistema de Gestión de Cursos</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="courses">
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <a class="navbar-brand" href="index.html">Academia Cursos</a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarMain">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarMain">
+      <ul id="menuLinks" class="navbar-nav ml-auto"></ul>
+    </div>
+  </nav>
+
+  <main class="container my-4">
+    <section>
+      <h2 class="mb-3">Cursos disponibles</h2>
+      <p class="text-muted">Seleccioná un curso y realizá tu inscripción online.</p>
+      <div id="coursesGrid" class="row">
+        <!-- cards de cursos -->
+      </div>
+    </section>
+
+    <hr />
+
+    <section id="misCursosSection" class="mt-4">
+      <h3>Mis cursos aprobados</h3>
+      <p class="text-muted">Listado de inscripciones que ya fueron aprobadas por el ADMIN.</p>
+      <div id="misCursosLista" class="list-group">
+        <!-- lista de inscripciones aprobadas -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer-main text-center py-3">
+    <small>Cursos - Sistema de Gestión de Cursos</small>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
